@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm VvJee 👋
+# Hi, I'm Jee Vale 👋
 
 **Independent developer building open-source AI agents & native desktop/mobile tools.**  
 独立开发者，专注开源 AI 智能体与原生端侧 / 桌面效率工具。
