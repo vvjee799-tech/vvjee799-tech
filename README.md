@@ -58,6 +58,12 @@
   </tr>
 </table>
 
+<p align="center">
+  <a href="https://github.com/vvjee799-tech/Floryx">
+    <img src="https://raw.githubusercontent.com/vvjee799-tech/Floryx/main/docs/assets/floryx-demo.gif" width="640" alt="Floryx 1.3.0 Demo" />
+  </a>
+</p>
+
 ---
 
 <p align="center">
